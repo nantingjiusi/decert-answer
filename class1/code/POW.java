@@ -6,15 +6,14 @@ public class POW {
 
 
     public static void main(String[] args) {
-        Random r = new Random();
-
         String nickname = "remus";
-        long start = System.currentTimeMillis();
-        pow(r, nickname, start, 4);
-        pow(r, nickname, start, 5);
+        pow(nickname, 4);
+        pow( nickname,  5);
     }
 
-    private static void pow(Random r, String nickname, long start, int zero) {
+    private static void pow( String nickname, int zero) {
+        long start = System.currentTimeMillis();
+        Random r = new Random();
         while (true) {
             double nonce = r.nextDouble();
             String nn = nickname + nonce;
